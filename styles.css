@@ -1,0 +1,116 @@
+@charset "utf-8";
+
+@font-face {
+	font-family: Kufam;
+	src: url('Kufam-Regular.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Teko;
+	src: url('Teko-Bold.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: Teko Regular;
+	src: url('Teko-Regular.ttf') format('truetype');
+}
+/* 
+	Assignment #4
+	Author: Christian Gower
+	Due Date: 10-22-2020
+	
+	Filename: gower_styles.css
+*/
+
+/* Root Variables */
+
+:root {
+	--bg-page: #070709;
+	--bg-body: #121014;
+	--bg-accent: #BB000E;
+	--bg-panel: #121014;
+	--bg-table: white;
+	--text: #F2ECEE;
+	--text-muted: #A89CA0;
+	--border: #26191D;
+	--highlight: #D22744;
+	--caption: #A89CA0;
+}
+
+/* HTML Styles */
+
+html {
+	background-color: var(--bg-page);
+}
+
+/* Body Styles */
+
+body {
+	width: 80%;
+	height: 100%;
+	margin: auto;
+	font-family: Kufam;
+	border-radius: 30px 30px 30px 30px;
+	padding: 5px;
+	background-color: var(--bg-body);
+	color: var(--text);
+}
+
+/* Header Styles */
+
+h1 {
+	font-family: Teko;
+}
+
+h2 {
+	font-family: 'Teko Regular';
+	text-align: center;
+}
+
+header {
+	text-align: center;
+}
+
+/* Navigation Syles */
+
+nav ul {
+	display: flex;
+	padding: 0;
+	margin: 0;
+}
+	
+nav li {
+	flex: 1;
+	list-style-type: none;
+	border-bottom: 8px double var(--border);
+	border-right: 4px solid var(--border);
+	padding-bottom: 5px;
+	text-align: center;
+}
+
+nav li:last-of-type {
+	border-right: none;
+}
+
+nav a {
+	color: var(--text);
+	background-color: var(--bg-accent);
+	text-decoration: none;
+	list-style-type: none;
+}
+
+a:visited {
+	color: var(--text);
+	list-style-type: none;
+}
+
+nav a:hover {
+	color: var(--text-muted);
+	background-color: var(--bg-accent);
+	text-decoration: none;
+	list-style-type: none;
+}
+
+li {
+	font-family: Kufam;
+}
