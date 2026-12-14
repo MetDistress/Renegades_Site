@@ -15,7 +15,7 @@
 	src: url('Teko-Regular.ttf') format('truetype');
 }
 /* 
-	Assignment #4
+	Assignhttps://github.com/MetDistressment #4
 	Author: Christian Gower
 	Due Date: 10-22-2020
 	
@@ -25,15 +25,15 @@
 /* Root Variables */
 
 :root {
-	--bg-page: #070709;
-	--bg-body: #121014;
-	--bg-accent: #BB000E;
-	--bg-panel: #121014;
+	--bg-page: #080C14;
+	--bg-body: #121D2B;
+	--bg-accent: #00D9FF;
+	--bg-panel: #E5B85C;
 	--bg-table: white;
 	--text: #E8EDF2;
-	--text-muted: #A89CA0;
-	--border: #26191D;
-	--highlight: #D22744;
+	--text-muted: #91A3B5;
+	--border: #E5B85C;
+	--highlight: #00D9FF;
 	--caption: #A89CA0;
 }
 
@@ -54,7 +54,7 @@ body {
             rgba(8, 12, 20, 0.75),
             rgba(8, 12, 20, 0.90)
         ),
-        url("images/background.jpg");
+        url("images/bg_001.jpg");
 	
 	background-size: cover;
 	background-position: center;
