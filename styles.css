@@ -63,6 +63,30 @@ body {
 
 }
 
+/* Main Styles */
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+
+    background-color: color-mix(
+        in srgb,
+        var(--bg-body) 75%,
+        transparent
+    );
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--bg-accent) 30%,
+        transparent
+    );
+
+    border-radius: 8px;
+
+    backdrop-filter: blur(8px);
+}
+
 /* Header Styles */
 
 h1 {
