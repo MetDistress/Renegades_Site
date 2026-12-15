@@ -14,6 +14,13 @@
 	font-family: Teko Regular;
 	src: url('Teko-Regular.ttf') format('truetype');
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .newsletter-list a {
+        transition: none;
+    }
+}
+
 /* 
 	Author: Christian Gower
 	Date Created: 12.14.2026
