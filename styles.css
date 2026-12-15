@@ -1,20 +1,5 @@
 @charset "utf-8";
 
-@font-face {
-	font-family: Kufam;
-	src: url('Kufam-Regular.ttf') format('truetype');
-}
-
-@font-face {
-	font-family: Teko;
-	src: url('Teko-Bold.ttf') format('truetype');
-}
-
-@font-face {
-	font-family: Teko Regular;
-	src: url('Teko-Regular.ttf') format('truetype');
-}
-
 @media (prefers-reduced-motion: reduce) {
     .newsletter-list a {
         transition: none;
