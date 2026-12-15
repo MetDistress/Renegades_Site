@@ -38,6 +38,7 @@
 
 html {
 	background-color: var(--bg-page);
+	scroll-behavior: smooth;
 }
 
 /* Body Styles */
@@ -164,6 +165,70 @@ h4 {
     font-weight: 500;
 
     color: var(--text);
+}
+
+/* Chronicle Table of Contents */
+
+.chronicle-nav {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+
+    background-color: var(--bg-body);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.chronicle-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.chronicle-nav li {
+    margin-bottom: 10px;
+}
+
+.chronicle-nav a {
+    display: block;
+
+    padding: 12px 15px;
+
+    background-color: var(--bg-page);
+    color: var(--text);
+
+    border-left: 3px solid var(--highlight);
+    border-radius: 4px;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.chronicle-nav a:hover {
+    background-color: var(--bg-accent);
+    color: var(--bg-page);
+
+    border-left-color: var(--bg-panel);
+
+    transform: translateX(5px);
+}
+
+.chronicle-nav a:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 3px;
+}
+
+.chronicle-nav h3 {
+    text-align: center;
+    color: var(--bg-panel);
+
+    margin-top: 0;
+    margin-bottom: 20px;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 /* Navigation Syles */
