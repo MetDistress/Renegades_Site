@@ -26,6 +26,12 @@
 	--border: #E5B85C;
 	--highlight: #00D9FF;
 	--caption: #A89CA0;
+/* Font Variables */
+
+	--font-title: 'Orbitron', sans-serif;
+	--font-heading: 'Rajdhani', sans-serif;
+	--font-body: 'Inter', sans-serif;
+
 }
 
 /* HTML Styles */
@@ -51,7 +57,7 @@ body {
 	background-position: center;
 	background-attachment: fixed;
 	
-	font-family: Arial, sans-serif;
+	font-family: var(--font-body);
 	color: var(--text);
 
 	display: flex;
@@ -85,19 +91,54 @@ main {
 	flex: 1;
 }
 
+main p {
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
 /* Header Styles */
+header {
+	text-align: center;
+}
 
 h1 {
-	font-family: Teko;
+    font-family: var(--font-title);
+    font-size: 2.5rem;
+    font-weight: 700;
+
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+
+    color: var(--text);
 }
 
 h2 {
-	font-family: 'Teko Regular';
-	text-align: center;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 600;
+
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    color: var(--bg-panel);
 }
 
-header {
-	text-align: center;
+h3 {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 600;
+
+    color: var(--highlight);
+}
+
+h4 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 500;
+
+    color: var(--text);
 }
 
 /* Navigation Syles */
