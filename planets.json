@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Mygeeto",
+    "region": "Outer Rim Territories",
+	"sector": "Albarrio",
+	"system": "Mygeeto",
+	"gridSquare": "K-5",
+    "climate": "Frigid Mountains",
+    "description": "Mygeeto was a frigid, crystalline planet located in the Albarrio sector's Mygeeto system of the Outer Rim Territories, and was the homeworld of the Lurmen species. The planet was initially discovered almost 7,000 years before the Battle of Yavin, and possession of the planet became heavily contested after its discovery. An InterGalactic Banking Clan stronghold, it was aligned with the Confederacy of Independent Systems during the Clone Wars. It was the site of the Third Battle of Mygeeto, and the Galactic Republic assaulted Mygeeto during the Outer Rim Sieges."
+  },
+  {
+    "name": "Nal Hutta",
+	"region": "Outer Rim Territories",
+	"sector": "Unknown",
+    "system": "Y'Toub",
+	"gridSquare": "S-12",
+    "climate": "Hot Swamps",
+    "description": "Nal Hutta, also known simply as Hutta, was a hot, swampy planet located deep within Hutt Space of the galaxy that was the homeworld of the Hutt species and headquarters of the Grand Hutt Council. Nal Hutta was a major haven for both the government-aligned Hutt Clan and other criminal elements of the galaxy, located far from galactic authorities. Its terrain was largely bloated swamps and bogs coated in greasy rains, all of which were greatly exacerbated by the Drengir crisis during the High Republic Era."
+  },
+  {
+    "name": "Nar Shaddaa",
+    "region": "Outer Rim Territories",
+	"sector": "Unknown",
+	"system": "Y'Toub",
+	"gridSquare": "S-12",
+    "climate": "Ecumenopolis",
+    "description": "Nar Shaddaa, nicknamed the 'Smuggler's Moon,' was the notorious moon of the planet Nal Hutta, homeworld of the Hutt species. It was home to a large criminal underworld dominated by bounty hunters and Hutt crime lords. An ecumenopolis, the entire surface of Nar Shaddaa was covered in urban sprawl. It was the homeworld of the Palliduvan bounty hunter Aurra Sing and the Jablogian enslaver Azmorigan."
+  },
+  {
+    "name": "Ossus",
+    "region": "Outer Rim Territories",
+	"sector": "Auril",
+	"system": "Adega",
+	"gridSquare": "R-6",
+    "climate": "Mountains, Hills, and Plains",
+    "description": "Ossus was a terrestrial planet located in the Adega system of the Outer Rim Territories' Auril sector that was affiliated with the Jedi Order. The planet was orbited by at least one forest moon. Some Jedi scholars made the case that Ossus was the site of the Jedi Order's first temple. According to the Qel-Droma Epics, Ossus was a Jedi retreat and the largest repository of Jedi knowledge in history. At the very least, Ossus housed the Great Jedi Library and a Jedi temple."
+  }
+]
