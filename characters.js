@@ -1,0 +1,85 @@
+async function loadCharacters() {
+
+    const container = document.getElementById("character-container");
+
+    try {
+
+        const response = await fetch("characters.json");
+
+        if (!response.ok) {
+            throw new Error("Unable to load character data.");
+        }
+
+        const characters = await response.json();
+
+        container.innerHTML = "";
+
+        characters.forEach(character => {
+
+            // Create character card
+            const article = document.createElement("article");
+            article.classList.add("character-card");
+
+            // Character name
+            const title = document.createElement("h3");
+            title.textContent = character.name;
+
+            // Character information
+            const details = document.createElement("div");
+            details.classList.add("character-details");
+
+            const fields = [
+                ["Class", character.class],
+                ["Species", character.species],
+                ["Age", character.age],
+                ["Sex", character.sex],
+                ["Home Planet", character.homePlanet],
+                ["Alignment", character.alignment],
+                ["Type", character.type]
+            ];
+
+            fields.forEach(([label, value]) => {
+
+                const paragraph = document.createElement("p");
+                const strong = document.createElement("strong");
+
+                strong.textContent = `${label}: `;
+
+                paragraph.append(
+                    strong,
+                    document.createTextNode(value ?? "Unknown")
+                );
+
+                details.appendChild(paragraph);
+
+            });
+
+            // Expandable backstory
+            const backstory = document.createElement("details");
+            backstory.classList.add("character-backstory");
+
+            const summary = document.createElement("summary");
+            summary.textContent = "Read Backstory";
+
+            const description = document.createElement("p");
+            description.textContent = character.backstory;
+
+            backstory.append(summary, description);
+
+            // Assemble character card
+            article.append(title, details, backstory);
+
+            container.appendChild(article);
+
+        });
+
+    } catch (error) {
+
+        container.textContent = "Unable to load character records.";
+        console.error(error);
+
+    }
+
+}
+
+document.addEventListener("DOMContentLoaded", loadCharacters);
