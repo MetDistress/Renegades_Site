@@ -478,6 +478,141 @@ h4 {
     }
 }
 
+/* Character Directory Styles */
+
+.character-directory {
+    margin-top: 40px;
+}
+
+.character-intro {
+    text-align: center;
+    color: var(--text-muted);
+    max-width: 700px;
+    margin: 20px auto 40px;
+}
+
+/* Character Container */
+
+#character-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 300px), 1fr)
+    );
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Character Cards */
+
+.character-card {
+    background-color: var(--bg-body);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--highlight);
+
+    box-shadow:
+        0 0 20px rgba(0, 217, 255, 0.15);
+}
+
+/* Character Names */
+
+.character-card h3 {
+    font-family: var(--font-heading);
+    color: var(--bg-panel);
+    font-size: 1.8rem;
+
+    margin-top: 0;
+    padding-bottom: 10px;
+
+    border-bottom: 2px solid var(--highlight);
+}
+
+/* Character Information */
+
+.character-details {
+    margin: 20px 0;
+    padding: 15px;
+
+    background-color: var(--bg-page);
+    border-left: 3px solid var(--highlight);
+    border-radius: 4px;
+}
+
+.character-details p {
+    margin: 8px 0;
+    font-size: 0.9rem;
+}
+
+.character-details strong {
+    color: var(--highlight);
+}
+
+/* Expandable Backstory */
+
+.character-backstory {
+    margin-top: 20px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.character-backstory summary {
+    padding: 15px;
+    background-color: var(--bg-page);
+    color: var(--highlight);
+
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.character-backstory summary:hover {
+    background-color: var(--bg-accent);
+    color: var(--bg-page);
+}
+
+.character-backstory summary:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: -3px;
+}
+
+.character-backstory p {
+    padding: 15px;
+    margin: 0;
+
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .character-card,
+    .character-backstory summary {
+        transition: none;
+    }
+
+    .character-card:hover {
+        transform: none;
+    }
+
+}
+
 /* Footer Styles */
 
 footer {
