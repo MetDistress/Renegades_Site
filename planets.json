@@ -9,6 +9,15 @@
     "description": "Coruscant, also known as Jewel of the Core Worlds, or Imperial Center during the Imperial Era, was an ecumenopolis planet located in the Coruscant system of the Coruscant subsector in the Core Worlds's Corusca sector that served as the throneworld of the both the Galactic Republic and the Galactic Empire that replaced it. Prior to being covered by over five thousand metallic levels of what would become known as Imperial City, Coruscant was the ancient homeworld of the Taung and Zhell species. Though debated by historians, the theory that Coruscant was the ancestral world of humans remained unproven. Noted for its cosmopolitan culture and towering skyscrapers, Coruscant's population consisted of trillions of citizens hailing from a vast array of both humanoid and alien species. In addition, Coruscant's strategic location at the end of several major trade routes enabled it to grow in power and influence, causing the city-planet to surpass its early rivals and become the hub of galactic culture, education, finance, fine arts, politics and technology. It was the location of several major landmarks, including the Jedi Temple, Monument Plaza, and the Senate Building."
   },
   {
+    "name": "Dxun",
+    "region": "Inner Rim Territories",
+	"sector": "Japrael",
+	"system": "Japrael",
+	"gridSquare": "O-9",
+    "climate": "Jungles",
+    "description": "Dxun, also known as the Demon Moon, was the largest of four moons that orbited the Inner Rim world of Onderon. Like its parent planet, it was covered almost entirely by dense jungles that were populated by many species of fierce, predatory animals."
+  },
+  {
     "name": "Mygeeto",
     "region": "Outer Rim Territories",
 	"sector": "Albarrio",
