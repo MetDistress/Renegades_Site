@@ -497,6 +497,33 @@ h4 {
     border-color: var(--highlight);
 }
 
+/* Galactic Region Filter */
+
+#planet-filter {
+    display: block;
+
+    width: 100%;
+    max-width: 500px;
+
+    margin: 15px auto 30px;
+    padding: 12px 15px;
+
+    background-color: var(--bg-page);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+
+    cursor: pointer;
+}
+
+#planet-filter:focus {
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+}
 
 /* Reduced Motion Accessibility */
 
