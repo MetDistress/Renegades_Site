@@ -83,3 +83,4 @@ async function loadCharacters() {
 }
 
 document.addEventListener("DOMContentLoaded", loadCharacters);
+//test
