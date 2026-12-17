@@ -12,6 +12,7 @@ async function loadCharacters() {
 
         const characters = await response.json();
         const searchInput = document.getElementById("character-search");
+        const characterFilter = document.getElementById("character-filter");
         
     function displayCharacters(characterList) {
 
@@ -84,24 +85,35 @@ async function loadCharacters() {
 
 displayCharacters(characters);
 
-searchInput.addEventListener("input", () => {
+function updateCharacters() {
 
     const searchTerm = searchInput.value.toLowerCase().trim();
 
+    const selectedType = characterFilter.value;
+
     const filteredCharacters = characters.filter(character => {
 
-    return (
-        character.name.toLowerCase().includes(searchTerm) ||
-        character.species.toLowerCase().includes(searchTerm) ||
-        character.class.toLowerCase().includes(searchTerm) ||
-        character.homePlanet.toLowerCase().includes(searchTerm)
-    );
+        const matchesSearch =
+            character.name.toLowerCase().includes(searchTerm) ||
+            character.species.toLowerCase().includes(searchTerm) ||
+            character.class.toLowerCase().includes(searchTerm) ||
+            character.homePlanet.toLowerCase().includes(searchTerm);
 
-});
+        const matchesType =
+            selectedType === "all" ||
+            character.type === selectedType;
+
+        return matchesSearch && matchesType;
+
+    });
 
     displayCharacters(filteredCharacters);
 
-});
+}
+
+searchInput.addEventListener("input", updateCharacters);
+
+characterFilter.addEventListener("change", updateCharacters);
         
     } catch (error) {
 
