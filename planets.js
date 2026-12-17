@@ -72,25 +72,36 @@ async function loadPlanets() {
 
 displayPlanets(planets);
 
-searchInput.addEventListener("input", () => {
+function updatePlanets() {
 
     const searchTerm = searchInput.value.toLowerCase().trim();
 
+    const selectedRegion = planetFilter.value;
+
     const filteredPlanets = planets.filter(planet => {
 
-        return (
+        const matchesSearch =
             planet.name.toLowerCase().includes(searchTerm) ||
             planet.region.toLowerCase().includes(searchTerm) ||
             planet.sector.toLowerCase().includes(searchTerm) ||
             planet.system.toLowerCase().includes(searchTerm) ||
-            planet.climate.toLowerCase().includes(searchTerm)
-        );
+            planet.climate.toLowerCase().includes(searchTerm);
+
+        const matchesRegion =
+            selectedRegion === "all" ||
+            planet.region === selectedRegion;
+
+        return matchesSearch && matchesRegion;
 
     });
 
     displayPlanets(filteredPlanets);
 
-});
+}
+
+searchInput.addEventListener("input", updatePlanets);
+
+planetFilter.addEventListener("change", updatePlanets);
 
         
     } catch (error) {
