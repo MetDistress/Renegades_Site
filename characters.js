@@ -11,10 +11,18 @@ async function loadCharacters() {
         }
 
         const characters = await response.json();
+        const searchInput = document.getElementById("character-search");
+        
+    function displayCharacters(characterList) {
 
         container.innerHTML = "";
 
-        characters.forEach(character => {
+        if (characterList.length === 0) {
+            container.textContent = "No characters found.";
+            return;
+        }
+
+        characterList.forEach(character => {
 
             // Create character card
             const article = document.createElement("article");
@@ -72,7 +80,22 @@ async function loadCharacters() {
             container.appendChild(article);
 
         });
+    }
 
+displayCharacters(characters);
+
+searchInput.addEventListener("input", () => {
+
+    const searchTerm = searchInput.value.toLowerCase().trim();
+
+    const filteredCharacters = characters.filter(character => {
+        return character.name.toLowerCase().includes(searchTerm);
+    });
+
+    displayCharacters(filteredCharacters);
+
+});
+        
     } catch (error) {
 
         container.textContent = "Unable to load character records.";
