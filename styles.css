@@ -466,6 +466,38 @@ h4 {
     line-height: 1.7;
 }
 
+/* Planet Search */
+
+#planet-search {
+    display: block;
+
+    width: 100%;
+    max-width: 500px;
+
+    margin: 25px auto;
+    padding: 15px 20px;
+
+    background-color: var(--bg-page);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+#planet-search::placeholder {
+    color: var(--text-muted);
+}
+
+#planet-search:focus {
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+    border-color: var(--highlight);
+}
+
+
 /* Reduced Motion Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
