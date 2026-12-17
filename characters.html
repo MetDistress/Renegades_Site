@@ -48,6 +48,12 @@
     			placeholder="Search name, species, class, or planet..."
     			aria-label="Search characters"
 			>
+			<label for="character-filter">Character Type:</label>
+				<select id="character-filter">
+   	 				<option value="all">All Characters</option>
+    				<option value="PC">Player Characters</option>
+    				<option value="NPC">Non-Player Characters</option>
+				</select>
         <div id="character-container">
             <p>Loading character records...</p>
         </div>
