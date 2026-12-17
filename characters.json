@@ -9,5 +9,82 @@
 	"alignment": "Chaotic Good",
 	"type": "PC",
     "backstory": "Aslan Pyne was born to a Devaronion cartel Engineer and a human cartel operative. The two ran missions with a cartel group contracted out by the Pyke Syndicate. When Aslan was a year old, his mother was diagnosed with a terminal radiation illness and could not continue running missions with the cartel, prompting his father to want to take Aslan and his mother and settle down somewhere and get her the treatment she needed. The Pykes demanded that the couple continue another string of missions, but it was one too many for her. Her body failed, and she died on the mission. 5 years after her passing, Aslan was diagnosed with the same illness that claimed the life of his mother. Fearing the death of his son, Aslan’s father hatched a plan to escape from the Pyke group that he was affiliated with. If his plan succeeded, he could take Aslan and himself, hide from the Pykes, get Aslan the medical care that he needed, and start a new life. His plan was successful, but nothing stays hidden from the Pyke Syndicate.... Around 9 years later, Aslan and his father were living on Telos and they finally settled into living a new life. Aslan was cured of his disease, but a member of the father’s old group managed to find them. After tracking down the two devaronians, the three members ambushed Aslan and his father in their home on Telos. Two members grappled and constrained Aslan, while the other member brutally killed Lev Pyne. In the struggle and confusion, it was hard to identify who the true killer was. They wore identical gear and masks to disguise themselves. Aslan pleaded that they let his father live, but it was useless. They left Aslan there and left the planet, not to be seen again. Aslan was left alone, orphaned, and angry. He spent the next few years wandering the galaxy, desperately trying to feel something again. He lost his sense of morality and had just one goal: getting even with the murderers who killed his father. He fell into the wrong crowd, taking up kill orders, poaching, smuggling, and any cartel job to gather any resources or information, all to find his father's killers."
+  },
+  {
+	"name": "Axon Arnjak",
+	"class": "Fighter/Bloodhunter",
+	"species": "Dathomiri Zabrak",
+	"age": "Unknown",
+	"sex": "M",
+    "homePlanet": "Unknown",
+	"alignment": "Unknown",
+	"type": "PC",
+    "backstory": "Axon Arnjak is Zabrak by birth, but Mandalorian by creed. He was raised in a Mandalorian clan most of his life. When we was older, his entire clan was murdered. He is haunted by their loss, and the unsettling feeling of not knowing how they died."
+  },
+  {
+	"name": "Arritatha",
+	"class": "Barbarian",
+	"species": "Wookiee(maybe Kaleesh?)",
+	"age": "Unknown",
+	"sex": "M",
+    "homePlanet": "Kashyyyk",
+	"alignment": "Lawful Good",
+	"type": "PC",
+    "backstory": "Arritatha, or Arri for short, is a wookiee from the planet Kashyyyk. He left home to become a mercenary as a young man, and did not return for a long time. When the Empire took over, his home village came under Imperial rule and his people were subjugated."
+  },
+  {
+	"name": "Grey Knight Garo the Swift",
+	"class": "Fighter",
+	"species": "Gank",
+	"age": "Unknown",
+	"sex": "M",
+    "homePlanet": "Unknown",
+	"alignment": "Chaotic Good",
+	"type": "PC",
+	"backstory": "Grey Knight Garo the Swift, originally Garo the Swindler, was a confidence artist who hustled people in games of Pazaak. Innately force sensitive, he used his powers to rig card games in his favor. Also using his powers in combat, he could move incredibly fast, making him a worthy combatant. The Renegades found him while sharing space in a prison cell on Ossus. Garo challenged Aslan Pyne to a game of Pazaak, and used his force mind powers to get the edge. Simultaneously, Bir Jarl used his powers on Aslan to grant Aslan the confidence to play back. He had an estranged brother who was a mercenary that tried to hunt Garo down and kill him. Eventually Garo was able to kill his brother, and after spending some time soul searching, Garo realized he had to embrace his force sensitivity and become the Grey Knight."
+  },
+  {
+	"name": "Bir Jarl",
+	"class": "Cleric/War Domain",
+	"species": "Kaleesh",
+	"age": "Unknown",
+	"sex": "M",
+    "homePlanet": "Kalee",
+	"alignment": "Lawful Good",
+	"type": "PC",
+    "backstory": "Bir Jarl is a Kaleesh Jedi who was taken to the Jedi temple as a child, after his entire tribe was destroyed. The Kaleesh people are a warring species, and have been victims of numerous attacks from the Yam'rii species from the neighboring planetary system, Huk. Bir was taken to the Jedi temple by a man only known as the Mentor. When he got older, he became a padawan under the instruction of Master Merrin, along with Jedi Padawan Arnas. "
+  },
+  {
+	"name": "Bob 'Mad Dog' Novastar",
+	"class": "Wizard/School of Evocation",
+	"species": "Human",
+	"age": "Unknown",
+	"sex": "M",
+    "homePlanet": "Tatooine",
+	"alignment": "Unknown",
+	"type": "PC",
+    "backstory": "Bob Novastar is a human from Tatooine. His parents, Jimmy and 'Ma' Novastar were moisture farmers and owned a small homestead. Since youth, Bob has always been a genius inventor and ambitious engineer. During the Clone Wars, Bob made an allegience with the separatists, and was the brain behind many of the unique creations in the Droid Army. Unbeknownst to Bob, his technologies and inventions were also used to create the Kaleesh cyborg Jedi killer, General Grievous. Bob also created an AI murderbot called Filchus (who oddly sounds a lot like James Spader), but he destroyed the sadistic clanker. Surely, the murderbot couldn't possibly come back to haunt Bob in any way."
+  },
+  {
+	"name": "Qan Bodul",
+	"class": "Fighter/Battle Master",
+	"species": "Elf",
+	"age": "14",
+	"sex": "M",
+    "homePlanet": "Unknown",
+	"alignment": "Chaotic Good (we think)",
+	"type": "PC",
+    "backstory": "Qan Bodul is the son of Darth Incommodus and has numerous siblings. Qan is an elite fighter and skilled Sith assassin, but when he got amnesia, he forgot about his evil past. Then he met the Renegades and became at odds with his father. "
+  },
+  {
+	"name": "Douglas",
+	"class": "Unknown",
+	"species": "Human",
+	"age": "Unknown",
+	"sex": "M",
+    "homePlanet": "Unknown",
+	"alignment": "Neutral Good",
+	"type": "NPC",
+    "backstory": "Douglas was the greatest man to ever live, since Trask Ulgo. He lost his wife and son on Mygeeto during the Great Jedi Purge. They were murdered by Clone Troopers following Order 66. Most of his life, Douglas was a skilled negotiator, and always guaranteed that cooler heads prevailed. He has an obsession with spoons, and made a lot of money gambling. He amassed so much wealth that he started Spoons Inc. and used the profits to cashflow the Renegades' escapades. His paths crossed again with his long lost daughter, Sinriel, during a Renegades adventure, and they traveled along with the Renegades for a long time. Sinriel did not know Douglas was her father, but he knew, and he kept it secret out of fear of losing her again. Eventually, Douglas sacrificed himself to save the Renegades and some Wookiee children, during an Imperial occupancy. He wrote a goodbye letter to the party and to Sinriel, in case of his untimely death, revealing the truth about Sinriel all these years later. He also left his estate to the Renegades."
   }
 ]
