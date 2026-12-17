@@ -10,7 +10,21 @@ async function loadPlanets() {
 
         const planets = await response.json();
         const searchInput = document.getElementById("planet-search");
+        const planetFilter = document.getElementById("planet-filter");
+        const regions = [...new Set(planets.map(planet => planet.region))];
 
+        regions.sort();
+
+        regions.forEach(region => {
+
+            const option = document.createElement("option");
+
+            option.value = region;
+            option.textContent = region;
+
+            planetFilter.appendChild(option);
+
+        });
         
         function displayPlanets(planetList) {
 
