@@ -9,10 +9,19 @@ async function loadPlanets() {
         }
 
         const planets = await response.json();
+        const searchInput = document.getElementById("planet-search");
 
-        container.innerHTML = "";
+        
+        function displayPlanets(planetList) {
 
-        planets.forEach(planet => {
+    container.innerHTML = "";
+
+    if (planetList.length === 0) {
+        container.textContent = "No planets found.";
+        return;
+    }
+
+    planetList.forEach(planet => {
             const article = document.createElement("article");
             article.classList.add("planet-card");
 
@@ -45,7 +54,31 @@ async function loadPlanets() {
             article.append(title, details, description);
             container.appendChild(article);
         });
+        }
 
+displayPlanets(planets);
+
+searchInput.addEventListener("input", () => {
+
+    const searchTerm = searchInput.value.toLowerCase().trim();
+
+    const filteredPlanets = planets.filter(planet => {
+
+        return (
+            planet.name.toLowerCase().includes(searchTerm) ||
+            planet.region.toLowerCase().includes(searchTerm) ||
+            planet.sector.toLowerCase().includes(searchTerm) ||
+            planet.system.toLowerCase().includes(searchTerm) ||
+            planet.climate.toLowerCase().includes(searchTerm)
+        );
+
+    });
+
+    displayPlanets(filteredPlanets);
+
+});
+
+        
     } catch (error) {
         container.textContent = "Unable to load planetary records.";
         console.error(error);
