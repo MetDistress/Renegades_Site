@@ -89,8 +89,15 @@ searchInput.addEventListener("input", () => {
     const searchTerm = searchInput.value.toLowerCase().trim();
 
     const filteredCharacters = characters.filter(character => {
-        return character.name.toLowerCase().includes(searchTerm);
-    });
+
+    return (
+        character.name.toLowerCase().includes(searchTerm) ||
+        character.species.toLowerCase().includes(searchTerm) ||
+        character.class.toLowerCase().includes(searchTerm) ||
+        character.homePlanet.toLowerCase().includes(searchTerm)
+    );
+
+});
 
     displayCharacters(filteredCharacters);
 
