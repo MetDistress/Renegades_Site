@@ -15,7 +15,7 @@
     "system": "Y'Toub",
 	"gridSquare": "S-12",
     "climate": "Hot Swamps",
-    "description": "Nal Hutta, also known simply as Hutta, was a hot, swampy planet located deep within Hutt Space of the galaxy that was the homeworld of the Hutt species and headquarters of the Grand Hutt Council. Nal Hutta was a major haven for both the government-aligned Hutt Clan and other criminal elements of the galaxy, located far from galactic authorities. Its terrain was largely bloated swamps and bogs coated in greasy rains, all of which were greatly exacerbated by the Drengir crisis during the High Republic Era."
+    "description": "Nal Hutta, also known simply as Hutta, was a hot, swampy planet located deep within Hutt Space of the galaxy that was the homeworld of the Hutt species and headquarters of the Grand Hutt Council. Nal Hutta was a major haven for both the government-aligned Hutt Clan and other criminal elements of the galaxy, located far from galactic authorities. Its terrain was largely bloated swamps and bogs coated in greasy rains, all of which were greatly exacerbated by the Drengir crisis during the High Republic Era. It's poles, however, experience sub-freezing temperatures and experience a snow tundra/permafrost climate. Morose Manor is located at the South Pole."
   },
   {
     "name": "Nar Shaddaa",
@@ -24,7 +24,7 @@
 	"system": "Y'Toub",
 	"gridSquare": "S-12",
     "climate": "Ecumenopolis",
-    "description": "Nar Shaddaa, nicknamed the 'Smuggler's Moon,' was the notorious moon of the planet Nal Hutta, homeworld of the Hutt species. It was home to a large criminal underworld dominated by bounty hunters and Hutt crime lords. An ecumenopolis, the entire surface of Nar Shaddaa was covered in urban sprawl. It was the homeworld of the Palliduvan bounty hunter Aurra Sing and the Jablogian enslaver Azmorigan."
+    "description": "Nar Shaddaa, nicknamed the 'Smuggler's Moon,' was the notorious moon of the planet Nal Hutta, homeworld of the Hutt species. It was home to a large criminal underworld dominated by bounty hunters and Hutt crime lords. An ecumenopolis, the entire surface of Nar Shaddaa was covered in urban sprawl. It was the home base for the Renegades and Master Merrin shortly after the Great Jedi Purge. It was also the homeworld of Sashie and Scaseoh, friends of the Renegades."
   },
   {
     "name": "Ossus",
@@ -33,6 +33,15 @@
 	"system": "Adega",
 	"gridSquare": "R-6",
     "climate": "Mountains, Hills, and Plains",
-    "description": "Ossus was a terrestrial planet located in the Adega system of the Outer Rim Territories' Auril sector that was affiliated with the Jedi Order. The planet was orbited by at least one forest moon. Some Jedi scholars made the case that Ossus was the site of the Jedi Order's first temple. According to the Qel-Droma Epics, Ossus was a Jedi retreat and the largest repository of Jedi knowledge in history. At the very least, Ossus housed the Great Jedi Library and a Jedi temple."
+    "description": "Ossus was a terrestrial planet located in the Adega system of the Outer Rim Territories' Auril sector that was affiliated with the Jedi Order. The planet was orbited by at least one forest moon. Some Jedi scholars made the case that Ossus was the site of the Jedi Order's first temple. According to the Qel-Droma Epics, Ossus was a Jedi retreat and the largest repository of Jedi knowledge in history. At the very least, Ossus housed the Great Jedi Library and a Jedi temple. It was also a battleground during the Jedi-Mandalorian Wars, and the site of the flaming fields of Revan."
   }
+  {
+    "name": "Tatooine",
+    "region": "Outer Rim Territories",
+	"sector": "Arkanis",
+	"system": "Tatoo",
+	"gridSquare": "R-16",
+    "climate": "Desert",
+    "description": "Tatooine was a sparsely inhabited circumbinary desert planet located in the galaxy's Outer Rim Territories. Part of a binary star system, the planet orbited two scorching suns, resulting in the world lacking the necessary surface water to sustain large populations. As a result, many residents of the planet instead drew water from the atmosphere via moisture farms. The planet also had little surface vegetation. It was the homeworld to the native Jawa and Tusken Raider species and of the Skywalker and the Novastar families."
+  }	
 ]
