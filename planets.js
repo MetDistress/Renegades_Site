@@ -62,11 +62,26 @@ async function loadPlanets() {
                 details.appendChild(paragraph);
             });
 
-            const description = document.createElement("p");
-            description.textContent = planet.description;
+                // Create expandable planet description
+                const planetDescription = document.createElement("details");
+                planetDescription.classList.add("planet-description");
 
-            article.append(title, details, description);
-            container.appendChild(article);
+                // Create clickable heading
+                const summary = document.createElement("summary");
+                summary.textContent = "Read Planet Description";
+
+                // Create description paragraph
+                const description = document.createElement("p");
+                description.textContent = planet.description;
+
+                // Assemble expandable section
+                planetDescription.append(summary, description);
+
+                // Assemble planet card
+                article.append(title, details, planetDescription);
+
+                container.appendChild(article);
+
         });
         }
 
