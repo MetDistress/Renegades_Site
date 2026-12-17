@@ -461,9 +461,66 @@ h4 {
 
 /* Planet Descriptions */
 
-.planet-card > p {
+/* Expandable Planet Descriptions */
+
+.planet-description {
+    margin-top: 20px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* Clickable Description Heading */
+
+.planet-description summary {
+    padding: 15px;
+
+    background-color: var(--bg-page);
+    color: var(--highlight);
+
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+/* Hover Effect */
+
+.planet-description summary:hover {
+    background-color: var(--bg-accent);
+    color: var(--bg-page);
+}
+
+/* Keyboard Accessibility */
+
+.planet-description summary:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: -3px;
+}
+
+/* Expanded Description Text */
+
+.planet-description p {
+    padding: 15px;
+    margin: 0;
+
     color: var(--text-muted);
-    line-height: 1.7;
+    line-height: 1.8;
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .planet-description summary {
+        transition: none;
+    }
+
 }
 
 /* Planet Search */
