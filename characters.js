@@ -33,6 +33,16 @@ async function loadCharacters() {
             const title = document.createElement("h3");
             title.textContent = character.name;
 
+            // Character portrait
+            const portrait = document.createElement("img");
+
+            portrait.src = character.portrait;
+            portrait.alt = `Portrait of ${character.name}`;
+
+            portrait.classList.add("character-portrait");
+
+            portrait.loading = "lazy";
+
             // Character information
             const details = document.createElement("div");
             details.classList.add("character-details");
@@ -76,7 +86,13 @@ async function loadCharacters() {
             backstory.append(summary, description);
 
             // Assemble character card
-            article.append(title, details, backstory);
+            article.appendChild(title);
+
+                if (character.portrait) {
+                    article.appendChild(portrait);
+                }
+
+            article.append(details, backstory);
 
             container.appendChild(article);
 
