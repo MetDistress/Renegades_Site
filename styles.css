@@ -67,6 +67,10 @@ body {
 
 }
 
+blockquote {
+  font-style: italic;
+}
+
 .chronicle-act {
     background-color: var(--bg-body);
     border: 1px solid var(--border);
