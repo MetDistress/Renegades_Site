@@ -38,10 +38,25 @@ async function loadPlanets() {
     planetList.forEach(planet => {
             const article = document.createElement("article");
             article.classList.add("planet-card");
-
+            //Planet Nmae
             const title = document.createElement("h3");
             title.textContent = planet.name;
 
+            // Planet image
+            const image = document.createElement("img");
+            
+            image.src = planet.image;
+            image.alt = `Image of ${planet.name}`;
+            
+            image.classList.add("planet-image");
+            
+            image.loading = "lazy";
+
+            image.addEventListener("error", () => {
+                image.remove();
+            });
+        
+        
             const details = document.createElement("div");
             details.classList.add("planet-details");
 
@@ -77,9 +92,16 @@ async function loadPlanets() {
                 // Assemble expandable section
                 planetDescription.append(summary, description);
 
-                // Assemble planet card
-                article.append(title, details, planetDescription);
-
+               // Assemble planet card
+                article.appendChild(title);
+                
+                // Only display an image if one is provided
+                if (planet.image) {
+                    article.appendChild(image);
+                }
+                
+                article.append(details, planetDescription);
+                
                 container.appendChild(article);
 
         });
