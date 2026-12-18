@@ -443,6 +443,26 @@ h4 {
     border-bottom: 2px solid var(--highlight);
 }
 
+/* Planet Images */
+
+.planet-image {
+    display: block;
+
+    width: 100%;
+    max-width: 250px;
+
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+
+    margin: 20px auto;
+
+    border: 2px solid var(--border);
+    border-radius: 8px;
+
+    box-shadow:
+        0 0 15px rgba(0, 217, 255, 0.15);
+}
+
 /* Planet Information */
 
 .planet-details {
