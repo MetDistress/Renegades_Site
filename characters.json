@@ -1,6 +1,7 @@
 [
   {
     "name": "Aslan Pyne",
+	"portrait": "images/characters/aslan.jpeg",
 	"class": "Rogue/Fighter",
 	"species": "Devaronian/Human",
 	"age": "22",
@@ -12,6 +13,7 @@
   },
   {
 	"name": "Axon Arnjak",
+	"portrait": "images/characters/axon.jpeg",
 	"class": "Fighter/Bloodhunter",
 	"species": "Dathomiri Zabrak",
 	"age": "Unknown",
@@ -23,6 +25,7 @@
   },
   {
 	"name": "Arritatha",
+	"portrait": "images/characters/arritatha.jpeg",
 	"class": "Barbarian",
 	"species": "Wookiee(maybe Kaleesh?)",
 	"age": "Unknown",
@@ -34,6 +37,7 @@
   },
   {
 	"name": "Grey Knight Garo the Swift",
+	"portrait": "images/characters/garo.jpg",
 	"class": "Fighter",
 	"species": "Gank",
 	"age": "Unknown",
@@ -45,6 +49,7 @@
   },
   {
 	"name": "Bir Jarl",
+	"portrait": "images/characters/bir.webp",
 	"class": "Cleric/War Domain",
 	"species": "Kaleesh",
 	"age": "Unknown",
@@ -56,6 +61,7 @@
   },
   {
 	"name": "Bob 'Mad Dog' Novastar",
+	"portrait": "images/characters/bob.jpeg",
 	"class": "Wizard/School of Evocation",
 	"species": "Human",
 	"age": "Unknown",
@@ -67,6 +73,7 @@
   },
   {
 	"name": "Qan Bodul",
+	"portrait": "images/characters/qan.jpg",
 	"class": "Fighter/Battle Master",
 	"species": "Elf",
 	"age": "14",
@@ -78,6 +85,7 @@
   },
   {
 	"name": "Douglas",
+	"portrait": "images/characters/douglas.jpeg",
 	"class": "Wizard/ School of Conjuration",
 	"species": "Human",
 	"age": "Unknown",
