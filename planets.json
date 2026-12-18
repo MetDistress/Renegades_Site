@@ -63,6 +63,15 @@
     "description": "Ossus was a terrestrial planet located in the Adega system of the Outer Rim Territories' Auril sector that was affiliated with the Jedi Order. The planet was orbited by at least one forest moon. Some Jedi scholars made the case that Ossus was the site of the Jedi Order's first temple. According to the Qel-Droma Epics, Ossus was a Jedi retreat and the largest repository of Jedi knowledge in history. At the very least, Ossus housed the Great Jedi Library and a Jedi temple. It was also a battleground during the Jedi-Mandalorian Wars, and the site of the flaming fields of Revan."
   },
   {
+    "name": "Ruusan",
+    "region": "Mid Rim Territories",
+	"sector": "Teraab",
+	"system": "Ruusan",
+	"gridSquare": "P-11",
+    "climate": "Canyons, Caves, and Rivers",
+    "description": "Ruusan was a planet in the Mid Rim most famous for the Ruusan campaign, the last stand of the Brotherhood of Darkness under Lord Kaan and the birthplace of Darth Bane's Order of the Sith Lords. The planet lent its name to the Ruusan Reformations enacted after the battle."
+  },
+  {
     "name": "Tatooine",
     "region": "Outer Rim Territories",
 	"sector": "Arkanis",
