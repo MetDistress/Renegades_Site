@@ -1,7 +1,7 @@
 [
   {
     "name": "Coruscant",
-	"image": "images/planets/coruscant.webp"
+	"image": "images/planets/coruscant.webp",
     "region": "Core Worlds",
 	"sector": "Corusca",
 	"system": "Coruscant",
@@ -11,7 +11,7 @@
   },
   {
     "name": "Dxun",
-  	"image": "images/planets/dxun.webp"
+  	"image": "images/planets/dxun.webp",
     "region": "Inner Rim Territories",
 	"sector": "Japrael",
 	"system": "Japrael",
@@ -21,7 +21,7 @@
   },
   {
     "name": "Kashyyyk",
-  	"image": "images/planets/kashyyyk.webp"
+  	"image": "images/planets/kashyyyk.webp",
     "region": "Mid Rim Territories",
 	"sector": "Mytaranor",
 	"system": "Kashyyyk",
@@ -31,7 +31,7 @@
   },
   {
     "name": "M4-78",
-	"image": "images/planets/m4-78.webp"	  
+	"image": "images/planets/m4-78.webp",	  
     "region": "Inner Rim Territories",
 	"sector": "Unknown",
 	"system": "M4-78",
@@ -41,7 +41,7 @@
   },
   {
     "name": "Mygeeto",
-	"image": "images/planets/mygeeto.webp"	  
+	"image": "images/planets/mygeeto.webp",	  
     "region": "Outer Rim Territories",
 	"sector": "Albarrio",
 	"system": "Mygeeto",
@@ -51,7 +51,7 @@
   },
   {
     "name": "Nal Hutta",
-	"image": "images/planets/nalhutta.webp"	  
+	"image": "images/planets/nalhutta.webp",	  
 	"region": "Outer Rim Territories",
 	"sector": "Unknown",
     "system": "Y'Toub",
@@ -61,7 +61,7 @@
   },
   {
     "name": "Nar Shaddaa",
-	"image": "images/planets/narshaddaa.webp"	  
+	"image": "images/planets/narshaddaa.webp",	  
     "region": "Outer Rim Territories",
 	"sector": "Unknown",
 	"system": "Y'Toub",
@@ -71,7 +71,7 @@
   },
   {
     "name": "Ossus",
-	"image": "images/planets/ossus.webp"
+	"image": "images/planets/ossus.webp",
     "region": "Outer Rim Territories",
 	"sector": "Auril",
 	"system": "Adega",
@@ -81,7 +81,7 @@
   },
   {
     "name": "Ruusan",
-	"image": "images/planets/ruusan.webp"	  
+	"image": "images/planets/ruusan.webp",	  
     "region": "Mid Rim Territories",
 	"sector": "Teraab",
 	"system": "Ruusan",
@@ -91,7 +91,7 @@
   },
   {
     "name": "Tatooine",
-	"image": "images/planets/tatooine.webp"	  
+	"image": "images/planets/tatooine.webp",	  
     "region": "Outer Rim Territories",
 	"sector": "Arkanis",
 	"system": "Tatoo",
