@@ -12,12 +12,22 @@
   {
     "name": "Dxun",
   	"image": "images/planets/dxun.webp",
-    "region": "Inner Rim Territories",
+    "region": "Inner Rim",
 	"sector": "Japrael",
 	"system": "Japrael",
 	"gridSquare": "O-9",
     "climate": "Jungles",
     "description": "Dxun, also known as the Demon Moon, was the largest of four moons that orbited the Inner Rim world of Onderon. Like its parent planet, it was covered almost entirely by dense jungles that were populated by many species of fierce, predatory animals."
+  },
+  {
+    "name": "Kalee",
+  	"image": "images/planets/kalee.webp",
+    "region": "Wild Space",
+	"sector": "Unknown",
+	"system": "Kalee",
+	"gridSquare": "J-4",
+    "climate": "Temperate, Tropical",
+    "description": "Kalee was a planet located in the star system of Wild Space that was the homeworld of the Kaleesh species, including General Grievous. It is also the homeworld of Jedi Knight, Bir Jarl. It was located on the border of the Kadok Regions."
   },
   {
     "name": "Kashyyyk",
@@ -32,12 +42,25 @@
   {
     "name": "M4-78",
 	"image": "images/planets/m4-78.webp",	  
-    "region": "Inner Rim Territories",
+    "region": "Inner Rim",
 	"sector": "Unknown",
 	"system": "M4-78",
 	"gridSquare": "O-9",
     "climate": "Technosphere",
     "description": "M4-78 was a legendary planet of droids, supposedly dating back to the Old Republic. I-5YQ once joked about being the deposed ruler of the planet while he was on Drongar. It is the homeworld of T4-3C, the Renegades' droid companion. M4-78 was a technosphere controlled by the Super Intelligence, M4-78. The Renegades met an android named I5-78 when visiting M4-78 to repair T4. The planet's atmosphere contains Dioxis gas, toxic to carbon lifeforms."
+  },
+
+  {
+    "name": "Manaan",
+	"image": "images/planets/manaan.webp",	  
+    "region": "Inner Rim",
+	"sector": "Unknown",
+	"system": "Pyrshak",
+	"gridSquare": "O-11",
+    "climate": "Aquatic",
+    "description": "Manaan was an aquatic planet in the Pyrshak system. It was home to the Selkath, an amphibious species. The planet was completely covered in water and was the only known source of the medicinal substance kolto in the galaxy. Controlled by the Rakata during pre-Republic history, it became independent following the collapse of their Infinite Empire. In the years leading up to and during the Jedi Civil War, kolto was so important to the galaxy that the Selkath were able to use their monopoly to enforce their policy of neutrality and autonomy. The Ahto City Civil Authority oversaw the only above-surface settlement on Manaan, the floating Ahto City built above Hrakert Rift, an abundant source of Kolto. Hiding in the depths of the rift lay a station where the Republic was trying to harvest Kolto at its source, aided by rebellious Selkath who saw the evil of the Sith Empire. This station fell in ruins when a Giant Firaxan Shark believed to be the source of Kolto and Selkath on the planet made the Selkath in the station go mad and rapidly kill the rest of the Crew. Eventually, Revan would find one of the star maps leading to the Star Forge. The map completed other maps found on Kashyyyk, Dantooine, Korriban, and Tatooine. During the Jedi Civil War, both the Sith Empire and the Galactic Republic attempted to get an upper hand in the war by creating secret deals that would give them more kolto. Since the Selkath preferred to stay neutral, they did not favor the Republic or the Sith, however some rebellious Selkath did. Ultimately, however, the Selkath banned the Sith from Manaan for trying to overthrow the government.
+
+When kolto was replaced in favor of bacta, the Republic abandoned Manaan, and the Selkath left Ahto City for their ancient cities in the depths of the planet's oceans. Manaan did not have further contact with the galaxy until the Selkath were enslaved by the Galactic Empire sometime during the Galactic Civil War. Under the manipulation of Darth Vader, the Order of Shasa later overthrew their Imperial masters, only to become servants to Darth Vader and Emperor Palpatine. It also later became a flashpoint during the Yuuzhan Vong War."
   },
   {
     "name": "Mygeeto",
@@ -69,6 +92,17 @@
     "climate": "Ecumenopolis",
     "description": "Nar Shaddaa, nicknamed the 'Smuggler's Moon,' was the notorious moon of the planet Nal Hutta, homeworld of the Hutt species. It was home to a large criminal underworld dominated by bounty hunters and Hutt crime lords. An ecumenopolis, the entire surface of Nar Shaddaa was covered in urban sprawl. It was the home base for the Renegades and Master Merrin shortly after the Great Jedi Purge. It was also the homeworld of Sashie and Scaseoh, friends of the Renegades."
   },
+
+  {
+    "name": "Onderon",
+	"image": "images/planets/onderon.webp",
+    "region": "Inner Rim",
+	"sector": "Japrael",
+	"system": "Japrael",
+	"gridSquare": "O-9",
+    "climate": "Temperate, Jungles",
+    "description": "Onderon was a jungle world located within the Inner Rim. During the Clone Wars, the planetary government seceded to the Confederacy of Independent Systems; in the Separatist Senate, Onderon was represented by Senator Mina Bonteri and later by her son, Lux Bonteri. In response to this political posture, a rebel cell on Onderon, led by siblings Steela and Saw Gerrera, formed with aid from the Jedi. This band of rebels excised the Separatist occupation from the planet, opening the door to joining the Galactic Republic. When Supreme Chancellor Sheev Palpatine transformed the Republic into the Galactic Empire and declared himself Emperor, the planet was taken over by the Imperials. This led to the formation of the Partisans led solely by Saw Gerrera."
+  },
   {
     "name": "Ossus",
 	"image": "images/planets/ossus.webp",
@@ -90,6 +124,16 @@
     "description": "Ruusan was a planet in the Mid Rim most famous for the Ruusan campaign, the last stand of the Brotherhood of Darkness under Lord Kaan and the birthplace of Darth Bane's Order of the Sith Lords. The planet lent its name to the Ruusan Reformations enacted after the battle."
   },
   {
+    "name": "Scarif",
+	"image": "images/planets/scarif.webp",	  
+    "region": "Outer Rim Territories",
+	"sector": "Abrion",
+	"system": "Scarif",
+	"gridSquare": "S-15",
+    "climate": "Temperate, Tropical Beaches",
+    "description": "Scarif was a remote, tropical planet located in the Abrion sector of the galaxy's Outer Rim Territories. During the Galactic Republic era, Scarif was a popular second-rate travel destination due to it's island beaches. Although a small and idyllic world, Scarif played an important part in the Galactic Empire's military-industrial complex, becoming the center for top-secret research beyond inspection distance of the prying eyes of the Imperial Senate. Among the projects stored here was the Death Star battle station, a construction project so important that the entire planet was covered by a planetary deflector shield that could only be entered via the Shield Gate, a Golan M3185 space station."
+  },
+  {
     "name": "Tatooine",
 	"image": "images/planets/tatooine.webp",	  
     "region": "Outer Rim Territories",
@@ -98,5 +142,17 @@
 	"gridSquare": "R-16",
     "climate": "Desert",
     "description": "Tatooine was a sparsely inhabited circumbinary desert planet located in the galaxy's Outer Rim Territories. Part of a binary star system, the planet orbited two scorching suns, resulting in the world lacking the necessary surface water to sustain large populations. As a result, many residents of the planet instead drew water from the atmosphere via moisture farms. The planet also had little surface vegetation. It was the homeworld to the native Jawa and Tusken Raider species and of the Skywalker and the Novastar families."
+  },
+  {
+    "name": "Telos IV",
+	"image": "images/planets/telos.webp",	  
+    "region": "Outer Rim Territories",
+	"sector": "Kwymar",
+	"system": "Telos",
+	"gridSquare": "Q-4",
+    "climate": "Temperate",
+    "description": "Telos IV, often called simply Telos, was the fourth world within the Telos system, located in the Outer Rim's Kwymar sector. It is the homeworld of Aslan Pyne and the burial site of Tris and Lev Pyne. Situated on the strategically important Hydian Way hyperlane, on the edge of Galactic Republic-controlled space, the Telosian military and economic power bases were considered vital to the survival of the Republic. In addition, the planet played host to the Agricultural Corps, where Jedi who had failed their training were sent to work as farmers and laborers. During one of the earliest battles of the Jedi Civil War, Telos was devastated by forces of the Sith Empire. Under orders from Darth Malak, former Republic admiral Saul Karath demanded the planet's surrender; upon being rebuffed, he carried out his orders to bombard the surface. Soon after, the Jedi Order, fearful of an attack on the Jedi Enclave on Dantooine and the possible loss of many valuable relics, chose Telos as the site for a secret Jedi academy and repository. This academy was eventually taken over by the Echani Handmaidens and Jedi Master Atris, from where she hoped to rebuild the shattered Order.
+
+In the year 3955 BBY, at the behest of Republic Supreme Chancellor Tol Cressa, Telos was chosen as the first planet to undergo a Republic-sponsored restoration effort. This initiative, if successful, would pave the way for the restoration of other planets that had been ravaged during the recent Mandalorian Wars and the conflict wrought by Darths Revan and Malak. The Telosian Restoration Project called for the construction of Citadel Station, an immense space station that orbited the planet, to implement the restoration process. Overseen by the Telosian Council, the Ithorian herd of Chodo Habat was chosen to manage the project. Telos and Citadel Station played a crucial part in the Jedi Exile's mission to end the First Jedi Purge, when the station was attacked by Sith forces under Darth Nihilus. In the wake of the battle, the Sith Triumvirate was defeated; this resulted in the eventual stabilization of the Republic. Due in part to the Exile's efforts, the Restoration Project was ultimately successful, and Telos once again became a lush planet, with many Sacred Places and national parks that drew tourists from throughout the galaxy."
   }
 ]
