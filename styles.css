@@ -1,54 +1,62 @@
 @charset "utf-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap');
+/*
+    Renegades: The Unspoken Tale
+    Author: Christian Gower
+    Date Created: 12.14.2026
 
-@media (prefers-reduced-motion: reduce) {
-    .newsletter-list a {
-        transition: none;
-    }
+    Fonts (Inter, Orbitron, Rajdhani) are loaded with <link> tags in each
+    page's <head> rather than imported here, so they don't block rendering.
 
-    #sidebar,
-    #menu-toggle:checked ~ #sidebar {
-        transition: none;
-    }
-}
-
-/* 
-	Author: Christian Gower
-	Date Created: 12.14.2026
+    Contents
+    1. Variables
+    2. Base
+    3. Typography
+    4. Page layout (header, main, footer)
+    5. Navigation
+    6. Home / newsletters
+    7. Chronicles
+    8. Directories (planets and characters share these styles)
+    9. Reduced motion
 */
 
-/* Root Variables */
+
+/* ==========================================================================
+   1. Variables
+   ========================================================================== */
 
 :root {
-	--bg-page: #080C14;
-	--bg-body: #121D2B;
-	--bg-accent: #00D9FF;
-	--bg-panel: #E5B85C;
-	--bg-table: white;
-	--text: #E8EDF2;
-	--text-muted: #91A3B5;
-	--border: #E5B85C;
-	--highlight: #00D9FF;
-	--caption: #A89CA0;
-/* Font Variables */
+    --bg-page: #080C14;
+    --bg-body: #121D2B;
+    --bg-accent: #00D9FF;
+    --bg-panel: #E5B85C;
+    --text: #E8EDF2;
+    --text-muted: #91A3B5;
+    --border: #E5B85C;
+    --highlight: #00D9FF;
 
-	--font-title: 'Orbitron', sans-serif;
-	--font-heading: 'Rajdhani', sans-serif;
-	--font-body: 'Inter', sans-serif;
+    /* Derived colors */
+    --highlight-tint: color-mix(in srgb, var(--highlight) 10%, transparent);
+    --highlight-glow: color-mix(in srgb, var(--highlight) 15%, transparent);
+    --bg-overlay: color-mix(in srgb, var(--bg-page) 95%, transparent);
 
+    /* Fonts */
+    --font-title: 'Orbitron', sans-serif;
+    --font-heading: 'Rajdhani', sans-serif;
+    --font-body: 'Inter', sans-serif;
 }
 
-/* Reset */
+
+/* ==========================================================================
+   2. Base
+   ========================================================================== */
 
 *, *::before, *::after {
-	box-sizing: border-box;
+    box-sizing: border-box;
 }
 
-/* HTML Styles */
-
 html {
-	background-color: var(--bg-page);
+    background-color: var(--bg-page);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -59,104 +67,42 @@ html {
 
 }
 
-/* Body Styles */
-
 body {
-	margin: 0;
-	min-height: 100vh;
+    margin: 0;
+    min-height: 100vh;
 
-	background:
+    font-family: var(--font-body);
+    color: var(--text);
+
+    display: flex;
+    flex-direction: column;
+}
+
+/*
+    The background image lives on a fixed pseudo-element instead of
+    "background-attachment: fixed", which iOS Safari doesn't support.
+*/
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background:
         linear-gradient(
             rgba(8, 12, 20, 0.75),
             rgba(8, 12, 20, 0.90)
         ),
         url("images/bg_001.jpg");
-	
-	background-size: cover;
-	background-position: center;
-	background-attachment: fixed;
-	
-	font-family: var(--font-body);
-	color: var(--text);
 
-	display: flex;
-	flex-direction: column;
-	/* background-color: var(--bg-body); */
-
+    background-size: cover;
+    background-position: center;
 }
 
-blockquote {
-  font-style: italic;
-}
 
-.chronicle-act {
-    background-color: var(--bg-body);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-
-    margin: 25px 0;
-    padding: 20px;
-}
-
-.chronicle-chapter {
-    padding: 20px;
-    margin: 15px 0;
-
-    border-left: 3px solid var(--highlight);
-}
-
-.chronicle-chapter h4 {
-    color: var(--bg-panel);
-    margin-top: 0;
-}
-
-.chronicle-chapter p {
-    line-height: 1.8;
-}
-
-/* Main Styles */
-
-main {
-    width: min(100% - 2rem, 1100px);
-    margin: 40px auto;
-    padding: 30px;
-
-    background-color: color-mix(
-        in srgb,
-        var(--bg-body) 75%,
-        transparent
-    );
-
-    border: 1px solid color-mix(
-        in srgb,
-        var(--bg-accent) 30%,
-        transparent
-    );
-
-    border-radius: 8px;
-
-    backdrop-filter: blur(8px);
-	flex: 1;
-}
-
-main p {
-    line-height: 1.7;
-    font-size: 1rem;
-}
-
-/* Header Styles */
-header {
-	text-align: center;
-}
-
-/* Leave room for the fixed Menu button on narrower screens */
-@media (max-width: 1280px) {
-
-    header {
-        padding: 70px 20px 0;
-    }
-
-}
+/* ==========================================================================
+   3. Typography
+   ========================================================================== */
 
 h1 {
     font-family: var(--font-title);
@@ -198,7 +144,257 @@ h4 {
     color: var(--text);
 }
 
-/* Chronicle Table of Contents */
+blockquote {
+    font-style: italic;
+}
+
+
+/* ==========================================================================
+   4. Page layout
+   ========================================================================== */
+
+header {
+    text-align: center;
+}
+
+/* Leave room for the fixed Menu button on narrower screens */
+@media (max-width: 1280px) {
+
+    header {
+        padding: 70px 20px 0;
+    }
+
+}
+
+main {
+    width: min(100% - 2rem, 1100px);
+    margin: 40px auto;
+    padding: 30px;
+
+    background-color: color-mix(
+        in srgb,
+        var(--bg-body) 75%,
+        transparent
+    );
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--bg-accent) 30%,
+        transparent
+    );
+
+    border-radius: 8px;
+
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+
+    flex: 1;
+}
+
+main p {
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* Scoped to the page footer so a <footer> inside an article is unaffected */
+
+body > footer {
+    margin-top: 60px;
+    padding: 25px 20px;
+
+    background-color: var(--bg-body);
+
+    border-top: 2px solid var(--border);
+
+    color: var(--text-muted);
+    text-align: center;
+
+    font-size: 0.9rem;
+}
+
+body > footer p {
+    margin: 10px 0;
+}
+
+body > footer a {
+    color: var(--highlight);
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+body > footer a:hover {
+    color: var(--bg-panel);
+    text-decoration: underline;
+}
+
+
+/* ==========================================================================
+   5. Navigation
+   ========================================================================== */
+
+#menu-toggle {
+    position: fixed;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.menu-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    padding: 12px 20px;
+
+    background-color: var(--bg-body);
+    color: var(--highlight);
+
+    border: 1px solid var(--highlight);
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    z-index: 1001;
+}
+
+#menu-toggle:focus-visible + .menu-button {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+
+    width: 240px;
+    height: 100vh;
+
+    background-color: var(--bg-overlay);
+
+    border-right: 2px solid var(--highlight);
+
+    /* Hidden from tab order and screen readers while closed */
+    visibility: hidden;
+
+    transition:
+        left 0.3s ease,
+        visibility 0s linear 0.3s;
+
+    z-index: 1000;
+}
+
+#menu-toggle:checked ~ #sidebar {
+    left: 0;
+    visibility: visible;
+
+    transition:
+        left 0.3s ease,
+        visibility 0s;
+}
+
+#sidebar ul {
+    list-style: none;
+    padding: 80px 20px 20px;
+    margin: 0;
+}
+
+#sidebar li {
+    margin-bottom: 15px;
+}
+
+#sidebar a {
+    display: block;
+
+    padding: 12px;
+
+    color: var(--text);
+    text-decoration: none;
+
+    border-left: 3px solid transparent;
+
+    transition: 0.3s ease;
+}
+
+#sidebar a:hover,
+#sidebar a:focus-visible {
+    color: var(--highlight);
+
+    background-color: var(--highlight-tint);
+
+    border-left: 3px solid var(--highlight);
+}
+
+#sidebar a:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: -2px;
+}
+
+#sidebar a[aria-current="page"] {
+    color: var(--highlight);
+
+    background-color: var(--highlight-tint);
+
+    border-left-color: var(--highlight);
+}
+
+
+/* ==========================================================================
+   6. Home / newsletters
+   ========================================================================== */
+
+.newsletter-section {
+    margin-top: 40px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+}
+
+.newsletter-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.newsletter-list a {
+    display: block;
+    padding: 15px 20px;
+
+    background-color: var(--bg-body);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.newsletter-list a:hover {
+    background-color: var(--bg-accent);
+    color: var(--bg-page);
+
+    border-color: var(--highlight);
+
+    transform: translateX(5px);
+}
+
+.newsletter-list a:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================================
+   7. Chronicles
+   ========================================================================== */
+
+/* Table of contents */
 
 .chronicle-nav {
     max-width: 600px;
@@ -209,6 +405,17 @@ h4 {
 
     border: 1px solid var(--border);
     border-radius: 8px;
+}
+
+.chronicle-nav h3 {
+    text-align: center;
+    color: var(--bg-panel);
+
+    margin-top: 0;
+    margin-bottom: 20px;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 .chronicle-nav ul {
@@ -251,18 +458,41 @@ h4 {
     outline-offset: 3px;
 }
 
-.chronicle-nav h3 {
-    text-align: center;
-    color: var(--bg-panel);
+/* Acts and chapters */
 
-    margin-top: 0;
-    margin-bottom: 20px;
+.chronicle-act {
+    background-color: var(--bg-body);
+    border: 1px solid var(--border);
+    border-radius: 8px;
 
-    letter-spacing: 2px;
-    text-transform: uppercase;
+    margin: 25px 0;
+    padding: 20px;
 }
 
-/* Collapsible Chronicle Headings */
+.chronicle-chapter {
+    padding: 20px;
+    margin: 15px 0;
+
+    border-left: 3px solid var(--highlight);
+}
+
+.chronicle-chapter h4 {
+    color: var(--bg-panel);
+    margin-top: 0;
+}
+
+.chronicle-chapter p {
+    line-height: 1.8;
+}
+
+/* Keep jump targets clear of the fixed Menu button */
+
+.chronicle-act,
+.chronicle-chapter {
+    scroll-margin-top: 80px;
+}
+
+/* Collapsible act headings */
 
 .chronicle-act summary {
     display: flex;
@@ -315,420 +545,19 @@ h4 {
     outline-offset: 3px;
 }
 
-/* Keep jump targets clear of the fixed Menu button */
 
-.chronicle-act,
-.chronicle-chapter {
-    scroll-margin-top: 80px;
-}
+/* ==========================================================================
+   8. Directories (planets and characters)
+   Both pages share one set of styles. The two class names are kept so the
+   existing JavaScript keeps working.
+   ========================================================================== */
 
-@media (prefers-reduced-motion: reduce) {
-
-    .chronicle-act summary::before {
-        transition: none;
-    }
-
-}
-
-/* Navigation Syles */
-
-#sidebar {
-    position: fixed;
-    top: 0;
-    left: -260px;
-
-    width: 240px;
-    height: 100vh;
-
-    background-color: rgba(8, 12, 20, 0.95);
-
-    border-right: 2px solid #00D9FF;
-
-    /* Hidden from tab order and screen readers while closed */
-    visibility: hidden;
-
-    transition:
-        left 0.3s ease,
-        visibility 0s linear 0.3s;
-
-
-    z-index: 1000;
-}
-
-#menu-toggle:checked ~ #sidebar {
-    left: 0;
-    visibility: visible;
-
-    transition:
-        left 0.3s ease,
-        visibility 0s;
-}
-
-.menu-button {
-    position: fixed;
-    top: 20px;
-    left: 20px;
-
-    padding: 12px 20px;
-
-    background-color: #121D2B;
-    color: #00D9FF;
-
-    border: 1px solid #00D9FF;
-    border-radius: 5px;
-
-    cursor: pointer;
-
-    z-index: 1001;
-}
-
-#menu-toggle {
-    position: fixed;
-    width: 1px;
-    height: 1px;
-    opacity: 0;
-}
-
-#menu-toggle:focus-visible + .menu-button {
-    outline: 2px solid white;
-    outline-offset: 4px;
-}
-
-#sidebar ul {
-    list-style: none;
-    padding: 80px 20px 20px;
-    margin: 0;
-}
-
-#sidebar li {
-    margin-bottom: 15px;
-}
-
-#sidebar a {
-    display: block;
-
-    padding: 12px;
-
-    color: #E8EDF2;
-    text-decoration: none;
-
-    border-left: 3px solid transparent;
-
-    transition: 0.3s ease;
-}
-
-#sidebar a:hover {
-    color: #00D9FF;
-
-    background-color: rgba(0, 217, 255, 0.1);
-
-    border-left: 3px solid #00D9FF;
-}
-
-#sidebar a:focus-visible {
-    color: #00D9FF;
-
-    background-color: rgba(0, 217, 255, 0.1);
-
-    border-left: 3px solid #00D9FF;
-    outline: 2px solid #00D9FF;
-    outline-offset: -2px;
-}
-
-#sidebar a[aria-current="page"] {
-    color: var(--highlight);
-
-    background-color: rgba(0, 217, 255, 0.1);
-
-    border-left-color: var(--highlight);
-}
-
-/* Newsletter Styles */
-
-.newsletter-section {
-    margin-top: 40px;
-    padding-top: 20px;
-
-    border-top: 1px solid var(--border);
-}
-
-.newsletter-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-
-    max-width: 600px;
-    margin: 20px auto;
-}
-
-.newsletter-list a {
-    display: block;
-    padding: 15px 20px;
-
-    background-color: var(--bg-body);
-    color: var(--text);
-
-    border: 1px solid var(--border);
-    border-radius: 5px;
-
-    text-decoration: none;
-
-    transition: all 0.3s ease;
-}
-
-.newsletter-list a:hover {
-    background-color: var(--bg-accent);
-    color: var(--bg-page);
-
-    border-color: var(--highlight);
-
-    transform: translateX(5px);
-}
-
-.newsletter-list a:focus-visible {
-    outline: 2px solid var(--highlight);
-    outline-offset: 3px;
-}
-
-/* Planet Directory Styles */
-
-.planet-directory {
-    margin-top: 40px;
-}
-
-.planet-intro {
-    text-align: center;
-    color: var(--text-muted);
-    max-width: 700px;
-    margin: 20px auto 40px;
-}
-
-#planet-container {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(min(100%, 300px), 1fr)
-    );
-    gap: 25px;
-    margin-top: 30px;
-}
-
-/* Individual Planet Cards */
-
-.planet-card {
-    background-color: var(--bg-body);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 25px;
-
-    transition:
-        transform 0.3s ease,
-        border-color 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-.planet-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--highlight);
-
-    box-shadow:
-        0 0 20px rgba(0, 217, 255, 0.15);
-}
-
-/* Planet Names */
-
-.planet-card h4 {
-    font-family: var(--font-heading);
-    color: var(--bg-panel);
-    font-size: 1.8rem;
-
-    margin-top: 0;
-    padding-bottom: 10px;
-
-    border-bottom: 2px solid var(--highlight);
-}
-
-/* Planet Images */
-
-.planet-image {
-    display: block;
-
-    width: 100%;
-    max-width: 250px;
-
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-
-    margin: 20px auto;
-
-    border: 2px solid var(--border);
-    border-radius: 8px;
-
-    box-shadow:
-        0 0 15px rgba(0, 217, 255, 0.15);
-}
-
-/* Planet Information */
-
-.planet-details {
-    margin: 20px 0;
-    padding: 15px;
-
-    background-color: var(--bg-page);
-    border-left: 3px solid var(--highlight);
-    border-radius: 4px;
-}
-
-.planet-details p {
-    margin: 8px 0;
-    font-size: 0.9rem;
-}
-
-.planet-details strong {
-    color: var(--highlight);
-}
-
-/* Planet Descriptions */
-
-/* Expandable Planet Descriptions */
-
-.planet-description {
-    margin-top: 20px;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    overflow: hidden;
-}
-
-/* Clickable Description Heading */
-
-.planet-description summary {
-    padding: 15px;
-
-    background-color: var(--bg-page);
-    color: var(--highlight);
-
-    font-family: var(--font-heading);
-    font-size: 1.2rem;
-    font-weight: 600;
-
-    cursor: pointer;
-
-    transition:
-        background-color 0.3s ease,
-        color 0.3s ease;
-}
-
-/* Hover Effect */
-
-.planet-description summary:hover {
-    background-color: var(--bg-accent);
-    color: var(--bg-page);
-}
-
-/* Keyboard Accessibility */
-
-.planet-description summary:focus-visible {
-    outline: 2px solid var(--highlight);
-    outline-offset: -3px;
-}
-
-/* Expanded Description Text */
-
-.planet-description p {
-    padding: 15px;
-    margin: 0;
-
-    color: var(--text-muted);
-    line-height: 1.8;
-}
-
-/* Reduced Motion */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .planet-description summary {
-        transition: none;
-    }
-
-}
-
-/* Planet Search */
-
-#planet-search {
-    display: block;
-
-    width: 100%;
-    max-width: 500px;
-
-    margin: 25px auto;
-    padding: 15px 20px;
-
-    background-color: var(--bg-page);
-    color: var(--text);
-
-    border: 1px solid var(--border);
-    border-radius: 5px;
-
-    font-family: var(--font-body);
-    font-size: 1rem;
-}
-
-#planet-search::placeholder {
-    color: var(--text-muted);
-}
-
-#planet-search:focus {
-    outline: 2px solid var(--highlight);
-    outline-offset: 2px;
-    border-color: var(--highlight);
-}
-
-/* Galactic Region Filter */
-
-#planet-filter {
-    display: block;
-
-    width: 100%;
-    max-width: 500px;
-
-    margin: 8px auto 30px;
-    padding: 12px 15px;
-
-    background-color: var(--bg-page);
-    color: var(--text);
-
-    border: 1px solid var(--border);
-    border-radius: 5px;
-
-    font-family: var(--font-body);
-    font-size: 1rem;
-
-    cursor: pointer;
-}
-
-#planet-filter:focus {
-    outline: 2px solid var(--highlight);
-    outline-offset: 2px;
-}
-
-/* Reduced Motion Accessibility */
-
-@media (prefers-reduced-motion: reduce) {
-    .planet-card {
-        transition: none;
-    }
-
-    .planet-card:hover {
-        transform: none;
-    }
-}
-
-/* Character Directory Styles */
-
+.planet-directory,
 .character-directory {
     margin-top: 40px;
 }
 
+.planet-intro,
 .character-intro {
     text-align: center;
     color: var(--text-muted);
@@ -736,135 +565,9 @@ h4 {
     margin: 20px auto 40px;
 }
 
-/* Character Container */
+/* Search box and filter */
 
-#character-container {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(min(100%, 300px), 1fr)
-    );
-    gap: 25px;
-    margin-top: 30px;
-}
-
-/* Character Cards */
-
-.character-card {
-    background-color: var(--bg-body);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 25px;
-
-    transition:
-        transform 0.3s ease,
-        border-color 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-.character-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--highlight);
-
-    box-shadow:
-        0 0 20px rgba(0, 217, 255, 0.15);
-}
-
-/* Character Names */
-
-.character-card h4 {
-    font-family: var(--font-heading);
-    color: var(--bg-panel);
-    font-size: 1.8rem;
-
-    margin-top: 0;
-    padding-bottom: 10px;
-
-    border-bottom: 2px solid var(--highlight);
-}
-
-/* Character Portraits */
-
-.character-portrait {
-    display: block;
-
-    width: 100%;
-    max-width: 250px;
-
-    aspect-ratio: 3 / 4;
-    object-fit: cover;
-
-    margin: 20px auto;
-
-    border: 2px solid var(--border);
-    border-radius: 8px;
-
-    box-shadow:
-        0 0 15px rgba(0, 217, 255, 0.15);
-}
-
-/* Character Information */
-
-.character-details {
-    margin: 20px 0;
-    padding: 15px;
-
-    background-color: var(--bg-page);
-    border-left: 3px solid var(--highlight);
-    border-radius: 4px;
-}
-
-.character-details p {
-    margin: 8px 0;
-    font-size: 0.9rem;
-}
-
-.character-details strong {
-    color: var(--highlight);
-}
-
-/* Expandable Backstory */
-
-.character-backstory {
-    margin-top: 20px;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    overflow: hidden;
-}
-
-.character-backstory summary {
-    padding: 15px;
-    background-color: var(--bg-page);
-    color: var(--highlight);
-
-    font-family: var(--font-heading);
-    font-size: 1.2rem;
-    font-weight: 600;
-
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-}
-
-.character-backstory summary:hover {
-    background-color: var(--bg-accent);
-    color: var(--bg-page);
-}
-
-.character-backstory summary:focus-visible {
-    outline: 2px solid var(--highlight);
-    outline-offset: -3px;
-}
-
-.character-backstory p {
-    padding: 15px;
-    margin: 0;
-
-    color: var(--text-muted);
-    line-height: 1.8;
-}
-
-/* Character Search */
-
+#planet-search,
 #character-search {
     display: block;
 
@@ -884,18 +587,33 @@ h4 {
     font-size: 1rem;
 }
 
+#planet-search::placeholder,
 #character-search::placeholder {
     color: var(--text-muted);
 }
 
+#planet-search:focus,
 #character-search:focus {
     outline: 2px solid var(--highlight);
     outline-offset: 2px;
     border-color: var(--highlight);
 }
 
-/* Character Type Filter */
+.planet-directory label,
+.character-directory label {
+    display: block;
 
+    max-width: 500px;
+    margin: 15px auto 0;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+#planet-filter,
 #character-filter {
     display: block;
 
@@ -917,71 +635,175 @@ h4 {
     cursor: pointer;
 }
 
+#planet-filter:focus,
 #character-filter:focus {
     outline: 2px solid var(--highlight);
     outline-offset: 2px;
 }
 
+/* Card grid */
 
-/* Reduced Motion */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .character-card,
-    .character-backstory summary {
-        transition: none;
-    }
-
-    .character-card:hover {
-        transform: none;
-    }
-
+#planet-container,
+#character-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 300px), 1fr)
+    );
+    gap: 25px;
+    margin-top: 30px;
 }
 
-/* Filter Labels */
+/* Cards */
 
-.planet-directory label,
-.character-directory label {
+.planet-card,
+.character-card {
+    background-color: var(--bg-body);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.planet-card:hover,
+.character-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--highlight);
+
+    box-shadow: 0 0 20px var(--highlight-glow);
+}
+
+.planet-card h4,
+.character-card h4 {
+    font-family: var(--font-heading);
+    color: var(--bg-panel);
+    font-size: 1.8rem;
+
+    margin-top: 0;
+    padding-bottom: 10px;
+
+    border-bottom: 2px solid var(--highlight);
+}
+
+/* Images */
+
+.planet-image,
+.character-portrait {
     display: block;
 
-    max-width: 500px;
-    margin: 15px auto 0;
+    width: 100%;
+    max-width: 250px;
 
-    color: var(--text-muted);
+    object-fit: cover;
 
-    font-family: var(--font-heading);
-    font-size: 1.1rem;
-    font-weight: 500;
+    margin: 20px auto;
+
+    border: 2px solid var(--border);
+    border-radius: 8px;
+
+    box-shadow: 0 0 15px var(--highlight-glow);
 }
 
-/* Footer Styles */
+.planet-image {
+    aspect-ratio: 1 / 1;
+}
 
-footer {
-    margin-top: 60px;
-    padding: 25px 20px;
+.character-portrait {
+    aspect-ratio: 3 / 4;
+}
 
-    background-color: var(--bg-body);
+/* Facts list */
 
-    border-top: 2px solid var(--border);
+.planet-details,
+.character-details {
+    margin: 20px 0;
+    padding: 15px;
 
-    color: var(--text-muted);
-    text-align: center;
+    background-color: var(--bg-page);
+    border-left: 3px solid var(--highlight);
+    border-radius: 4px;
+}
 
+.planet-details p,
+.character-details p {
+    margin: 8px 0;
     font-size: 0.9rem;
 }
 
-footer p {
-    margin: 10px 0;
-}
-
-footer a {
+.planet-details strong,
+.character-details strong {
     color: var(--highlight);
-    text-decoration: none;
-
-    transition: color 0.3s ease;
 }
 
-footer a:hover {
-    color: var(--bg-panel);
-    text-decoration: underline;
+/* Expandable description / backstory */
+
+.planet-description,
+.character-backstory {
+    margin-top: 20px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.planet-description summary,
+.character-backstory summary {
+    padding: 15px;
+
+    background-color: var(--bg-page);
+    color: var(--highlight);
+
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.planet-description summary:hover,
+.character-backstory summary:hover {
+    background-color: var(--bg-accent);
+    color: var(--bg-page);
+}
+
+.planet-description summary:focus-visible,
+.character-backstory summary:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: -3px;
+}
+
+.planet-description p,
+.character-backstory p {
+    padding: 15px;
+    margin: 0;
+
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================================
+   9. Reduced motion (kept last so it overrides everything above)
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *, *::before, *::after {
+        transition: none !important;
+    }
+
+    .planet-card:hover,
+    .character-card:hover,
+    .chronicle-nav a:hover,
+    .newsletter-list a:hover {
+        transform: none;
+    }
+
 }
