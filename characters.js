@@ -1,143 +1,63 @@
-async function loadCharacters() {
+import { initDirectory } from "./directory.js";
 
-    const container = document.getElementById("character-container");
+// The JSON stores short codes; the page shows the full wording.
+const TYPE_LABELS = {
+    PC: "Player Character",
+    NPC: "Non-Player Character"
+};
 
-    try {
+initDirectory({
 
-        const response = await fetch("characters.json");
+    // Where the data lives and which page elements to use
+    dataUrl: "characters.json",
+    containerId: "character-container",
+    searchId: "character-search",
+    filterId: "character-filter",
 
-        if (!response.ok) {
-            throw new Error("Unable to load character data.");
-        }
+    // How each card looks
+    cardClass: "character-card",
+    titleField: "name",
 
-        const characters = await response.json();
-        const searchInput = document.getElementById("character-search");
-        const characterFilter = document.getElementById("character-filter");
-        
-    function displayCharacters(characterList) {
+    image: {
+        field: "portrait",
+        className: "character-portrait",
+        alt: name => `Portrait of ${name}`
+    },
 
-        container.innerHTML = "";
+    // [label shown on the card, JSON key or function(record)]
+    facts: {
+        className: "character-details",
+        fields: [
+            ["Class", "class"],
+            ["Species", "species"],
+            ["Age", "age"],
+            ["Sex", "sex"],
+            ["Home Planet", "homePlanet"],
+            ["Alignment", "alignment"],
+            ["Type", character => TYPE_LABELS[character.type] ?? character.type]
+        ]
+    },
 
-        if (characterList.length === 0) {
-            container.textContent = "No characters found.";
-            return;
-        }
+    expandable: {
+        className: "character-backstory",
+        summary: "Read Backstory",
+        field: "backstory"
+    },
 
-        characterList.forEach(character => {
+    // The drop-down options (PC / NPC) are written in characters.html
+    filter: {
+        field: "type",
+        populate: false
+    },
 
-            // Create character card
-            const article = document.createElement("article");
-            article.classList.add("character-card");
+    // Matches here are listed first; backstories are searched too, but
+    // matches found only there are listed after the rest.
+    searchFields: ["name", "class", "species", "homePlanet", "alignment"],
+    deepSearchFields: ["backstory"],
 
-            // Character name
-            const title = document.createElement("h4");
-            title.textContent = character.name;
-
-            // Character portrait
-            const portrait = document.createElement("img");
-
-            portrait.src = character.portrait;
-            portrait.alt = `Portrait of ${character.name}`;
-
-            portrait.classList.add("character-portrait");
-
-            portrait.loading = "lazy";
-
-            // Character information
-            const details = document.createElement("div");
-            details.classList.add("character-details");
-
-            const fields = [
-                ["Class", character.class],
-                ["Species", character.species],
-                ["Age", character.age],
-                ["Sex", character.sex],
-                ["Home Planet", character.homePlanet],
-                ["Alignment", character.alignment],
-                ["Type", character.type]
-            ];
-
-            fields.forEach(([label, value]) => {
-
-                const paragraph = document.createElement("p");
-                const strong = document.createElement("strong");
-
-                strong.textContent = `${label}: `;
-
-                paragraph.append(
-                    strong,
-                    document.createTextNode(value ?? "Unknown")
-                );
-
-                details.appendChild(paragraph);
-
-            });
-
-            // Expandable backstory
-            const backstory = document.createElement("details");
-            backstory.classList.add("character-backstory");
-
-            const summary = document.createElement("summary");
-            summary.textContent = "Read Backstory";
-
-            const description = document.createElement("p");
-            description.textContent = character.backstory;
-
-            backstory.append(summary, description);
-
-            // Assemble character card
-            article.appendChild(title);
-
-                if (character.portrait) {
-                    article.appendChild(portrait);
-                }
-
-            article.append(details, backstory);
-
-            container.appendChild(article);
-
-        });
+    messages: {
+        empty: "No characters found.",
+        error: "Unable to load character records."
     }
 
-displayCharacters(characters);
-
-function updateCharacters() {
-
-    const searchTerm = searchInput.value.toLowerCase().trim();
-
-    const selectedType = characterFilter.value;
-
-    const filteredCharacters = characters.filter(character => {
-
-        const matchesSearch =
-            character.name.toLowerCase().includes(searchTerm) ||
-            character.species.toLowerCase().includes(searchTerm) ||
-            character.class.toLowerCase().includes(searchTerm) ||
-            character.homePlanet.toLowerCase().includes(searchTerm);
-
-        const matchesType =
-            selectedType === "all" ||
-            character.type === selectedType;
-
-        return matchesSearch && matchesType;
-
-    });
-
-    displayCharacters(filteredCharacters);
-
-}
-
-searchInput.addEventListener("input", updateCharacters);
-
-characterFilter.addEventListener("change", updateCharacters);
-        
-    } catch (error) {
-
-        container.textContent = "Unable to load character records.";
-        console.error(error);
-
-    }
-
-}
-
-document.addEventListener("DOMContentLoaded", loadCharacters);
+});
