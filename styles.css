@@ -49,7 +49,14 @@
 
 html {
 	background-color: var(--bg-page);
-	scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+    html {
+        scroll-behavior: smooth;
+    }
+
 }
 
 /* Body Styles */
@@ -142,9 +149,18 @@ header {
 	text-align: center;
 }
 
+/* Leave room for the fixed Menu button on narrower screens */
+@media (max-width: 1280px) {
+
+    header {
+        padding: 70px 20px 0;
+    }
+
+}
+
 h1 {
     font-family: var(--font-title);
-    font-size: 2.5rem;
+    font-size: clamp(1.4rem, 5vw, 2.5rem);
     font-weight: 700;
 
     text-align: center;
@@ -249,6 +265,11 @@ h4 {
 /* Collapsible Chronicle Headings */
 
 .chronicle-act summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+
     cursor: pointer;
 
     padding: 15px 20px;
@@ -268,6 +289,45 @@ h4 {
 .chronicle-act summary h3 {
     margin: 0;
     color: var(--highlight);
+}
+
+.chronicle-act summary::-webkit-details-marker {
+    display: none;
+}
+
+.chronicle-act summary::before {
+    content: "\25B8";
+    flex: none;
+
+    color: var(--highlight);
+    font-size: 1.4rem;
+    line-height: 1;
+
+    transition: transform 0.2s ease;
+}
+
+.chronicle-act[open] > summary::before {
+    transform: rotate(90deg);
+}
+
+.chronicle-act summary:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 3px;
+}
+
+/* Keep jump targets clear of the fixed Menu button */
+
+.chronicle-act,
+.chronicle-chapter {
+    scroll-margin-top: 80px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .chronicle-act summary::before {
+        transition: none;
+    }
+
 }
 
 /* Navigation Syles */
@@ -365,6 +425,24 @@ h4 {
     border-left: 3px solid #00D9FF;
 }
 
+#sidebar a:focus-visible {
+    color: #00D9FF;
+
+    background-color: rgba(0, 217, 255, 0.1);
+
+    border-left: 3px solid #00D9FF;
+    outline: 2px solid #00D9FF;
+    outline-offset: -2px;
+}
+
+#sidebar a[aria-current="page"] {
+    color: var(--highlight);
+
+    background-color: rgba(0, 217, 255, 0.1);
+
+    border-left-color: var(--highlight);
+}
+
 /* Newsletter Styles */
 
 .newsletter-section {
@@ -405,6 +483,11 @@ h4 {
     border-color: var(--highlight);
 
     transform: translateX(5px);
+}
+
+.newsletter-list a:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 3px;
 }
 
 /* Planet Directory Styles */
@@ -454,7 +537,7 @@ h4 {
 
 /* Planet Names */
 
-.planet-card h3 {
+.planet-card h4 {
     font-family: var(--font-heading);
     color: var(--bg-panel);
     font-size: 1.8rem;
@@ -608,7 +691,7 @@ h4 {
     width: 100%;
     max-width: 500px;
 
-    margin: 15px auto 30px;
+    margin: 8px auto 30px;
     padding: 12px 15px;
 
     background-color: var(--bg-page);
@@ -689,7 +772,7 @@ h4 {
 
 /* Character Names */
 
-.character-card h3 {
+.character-card h4 {
     font-family: var(--font-heading);
     color: var(--bg-panel);
     font-size: 1.8rem;
@@ -819,7 +902,7 @@ h4 {
     width: 100%;
     max-width: 500px;
 
-    margin: 15px auto 30px;
+    margin: 8px auto 30px;
     padding: 12px 15px;
 
     background-color: var(--bg-page);
@@ -853,6 +936,22 @@ h4 {
         transform: none;
     }
 
+}
+
+/* Filter Labels */
+
+.planet-directory label,
+.character-directory label {
+    display: block;
+
+    max-width: 500px;
+    margin: 15px auto 0;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 500;
 }
 
 /* Footer Styles */

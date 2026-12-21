@@ -30,7 +30,7 @@ async function loadCharacters() {
             article.classList.add("character-card");
 
             // Character name
-            const title = document.createElement("h3");
+            const title = document.createElement("h4");
             title.textContent = character.name;
 
             // Character portrait

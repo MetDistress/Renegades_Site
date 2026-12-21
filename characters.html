@@ -20,12 +20,12 @@
 		<label for="menu-toggle" class="menu-button">
    	    	☰ Menu
 		</label>
-    <nav id="sidebar">
+    <nav id="sidebar" aria-label="Main">
 		<ul>
 			<li><a href="home.html">Home</a></li>
 			<li><a href="planets.html">Planets</a></li>
 			<li><a href="chronicles.html">Chronicles</a></li>
-			<li><a href="characters.html">Characters</a></li>
+			<li><a href="characters.html" aria-current="page">Characters</a></li>
 			<li><a href="home.html#NEWS">Newsletters</a></li>
 		</ul>	
 	  </nav>
@@ -54,7 +54,7 @@
     				<option value="PC">Player Characters</option>
     				<option value="NPC">Non-Player Characters</option>
 				</select>
-        <div id="character-container">
+        <div id="character-container" aria-live="polite">
             <p>Loading character records...</p>
         </div>
 

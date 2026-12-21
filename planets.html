@@ -20,10 +20,10 @@
 		<label for="menu-toggle" class="menu-button">
    	    	☰ Menu
 		</label>
-    <nav id="sidebar">
+    <nav id="sidebar" aria-label="Main">
 		<ul>
 			<li><a href="home.html">Home</a></li>
-			<li><a href="planets.html">Planets</a></li>
+			<li><a href="planets.html" aria-current="page">Planets</a></li>
 			<li><a href="chronicles.html">Chronicles</a></li>
 			<li><a href="characters.html">Characters</a></li>
 			<li><a href="home.html#NEWS">Newsletters</a></li>
@@ -52,7 +52,7 @@
     			<option value="all">All Regions</option>
 			</select>
 		
-        <div id="planet-container">
+        <div id="planet-container" aria-live="polite">
             <p>Loading planetary records...</p>
         </div>
 

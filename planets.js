@@ -39,7 +39,7 @@ async function loadPlanets() {
             const article = document.createElement("article");
             article.classList.add("planet-card");
             //Planet Nmae
-            const title = document.createElement("h3");
+            const title = document.createElement("h4");
             title.textContent = planet.name;
 
             // Planet image
